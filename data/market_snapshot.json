@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04T21:55:13.141659Z",
+  "actualizado": "2026-12-05T02:42:29.445036Z",
   "mercado": {
     "variacion_promedio": -3.44,
     "detalle_indices": {
@@ -33,25 +33,11 @@
     "CORE_GLOBAL": {
       "ranking": [
         {
-          "ticker": "VTSAX",
-          "nombre": "Vanguard Total Stock Market Index Fund",
-          "rendimiento_1m_pct": -2.19,
-          "fuente": "Yahoo Finance",
-          "vanguard": true
-        },
-        {
           "ticker": "VXUS",
           "nombre": "Vanguard Total International Stock ETF",
           "rendimiento_1m_pct": -2.42,
           "fuente": "Yahoo Finance",
           "vanguard": true
-        },
-        {
-          "ticker": "VFIAX",
-          "nombre": "Vanguard 500 Index Fund (Admiral)",
-          "rendimiento_1m_pct": -2.72,
-          "fuente": "Yahoo Finance",
-          "vanguard": false
         },
         {
           "ticker": "VT",
@@ -61,17 +47,31 @@
           "vanguard": true
         },
         {
+          "ticker": "VTSAX",
+          "nombre": "Vanguard Total Stock Market Index Fund",
+          "rendimiento_1m_pct": -3.48,
+          "fuente": "Yahoo Finance",
+          "vanguard": true
+        },
+        {
           "ticker": "VTI",
           "nombre": "Vanguard Total Stock Market ETF",
           "rendimiento_1m_pct": -3.51,
           "fuente": "Yahoo Finance",
           "vanguard": true
+        },
+        {
+          "ticker": "VFIAX",
+          "nombre": "Vanguard 500 Index Fund (Admiral)",
+          "rendimiento_1m_pct": -4.13,
+          "fuente": "Yahoo Finance",
+          "vanguard": false
         }
       ],
       "mejor_opcion": {
-        "ticker": "VTSAX",
-        "nombre": "Vanguard Total Stock Market Index Fund",
-        "rendimiento_1m_pct": -2.19,
+        "ticker": "VXUS",
+        "nombre": "Vanguard Total International Stock ETF",
+        "rendimiento_1m_pct": -2.42,
         "fuente": "Yahoo Finance",
         "vanguard": true
       }
