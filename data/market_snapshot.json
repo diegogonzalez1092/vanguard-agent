@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T06:56:54.891971Z",
+  "actualizado": "2026-12-16T09:22:13.089327Z",
   "mercado": {
     "variacion_promedio": NaN,
     "detalle_indices": {
@@ -25,7 +25,7 @@
       }
     },
     "vix": {
-      "valor": 48.16,
+      "valor": -13.59,
       "fuente": "Yahoo Finance"
     }
   },
