@@ -1,31 +1,31 @@
 {
-  "actualizado": "2026-12-22T20:18:50.034978Z",
+  "actualizado": "2026-12-23T00:50:53.555732Z",
   "mercado": {
-    "variacion_promedio": -3.72,
+    "variacion_promedio": -3.46,
     "detalle_indices": {
       "S&P 500": {
-        "valor": -2.9,
+        "valor": -2.28,
         "fuente": "Yahoo Finance"
       },
       "Nasdaq": {
-        "valor": -1.59,
+        "valor": -1.28,
         "fuente": "Yahoo Finance"
       },
       "Dow Jones": {
-        "valor": -4.78,
+        "valor": -4.66,
         "fuente": "Yahoo Finance"
       },
       "Russell 2000": {
-        "valor": -5.16,
+        "valor": -5.12,
         "fuente": "Yahoo Finance"
       },
       "MSCI World (proxy VT)": {
-        "valor": -4.16,
+        "valor": -3.96,
         "fuente": "Yahoo Finance"
       }
     },
     "vix": {
-      "valor": 0.29,
+      "valor": -0.8,
       "fuente": "Yahoo Finance"
     }
   },
@@ -49,21 +49,21 @@
         {
           "ticker": "SPY",
           "nombre": "SPDR S&P 500 ETF Trust",
-          "rendimiento_1m_pct": -2.73,
+          "rendimiento_1m_pct": -2.51,
           "fuente": "Yahoo Finance",
           "vanguard": false
         },
         {
           "ticker": "IVV",
           "nombre": "iShares Core S&P 500 ETF",
-          "rendimiento_1m_pct": -2.74,
+          "rendimiento_1m_pct": -2.53,
           "fuente": "Yahoo Finance",
           "vanguard": false
         },
         {
           "ticker": "VOO",
           "nombre": "Vanguard S&P 500 ETF",
-          "rendimiento_1m_pct": -2.75,
+          "rendimiento_1m_pct": -2.54,
           "fuente": "Yahoo Finance",
           "vanguard": true
         }
@@ -88,28 +88,28 @@
         {
           "ticker": "VYM",
           "nombre": "Vanguard High Dividend Yield ETF",
-          "rendimiento_1m_pct": -3.02,
+          "rendimiento_1m_pct": -2.91,
           "fuente": "Yahoo Finance",
           "vanguard": true
         },
         {
           "ticker": "VIG",
           "nombre": "Vanguard Dividend Appreciation ETF",
-          "rendimiento_1m_pct": -3.05,
+          "rendimiento_1m_pct": -2.94,
           "fuente": "Yahoo Finance",
           "vanguard": true
         },
         {
           "ticker": "SCHD",
           "nombre": "Schwab U.S. Dividend Equity ETF",
-          "rendimiento_1m_pct": -3.44,
+          "rendimiento_1m_pct": -3.4,
           "fuente": "Yahoo Finance",
           "vanguard": false
         },
         {
           "ticker": "VYMI",
           "nombre": "Vanguard International High Dividend Yield ETF",
-          "rendimiento_1m_pct": -5.14,
+          "rendimiento_1m_pct": -5.03,
           "fuente": "Yahoo Finance",
           "vanguard": true
         }
@@ -127,35 +127,35 @@
         {
           "ticker": "QQQ",
           "nombre": "Invesco QQQ Trust (Nasdaq-100)",
-          "rendimiento_1m_pct": -1.05,
+          "rendimiento_1m_pct": -0.65,
           "fuente": "Yahoo Finance",
           "vanguard": false
         },
         {
           "ticker": "VUG",
           "nombre": "Vanguard Growth ETF",
-          "rendimiento_1m_pct": -2.31,
+          "rendimiento_1m_pct": -2.03,
           "fuente": "Yahoo Finance",
           "vanguard": true
         },
         {
           "ticker": "XLK",
           "nombre": "Technology Select Sector SPDR Fund",
-          "rendimiento_1m_pct": -2.76,
+          "rendimiento_1m_pct": -2.32,
           "fuente": "Yahoo Finance",
           "vanguard": false
         },
         {
           "ticker": "VOOG",
           "nombre": "Vanguard S&P 500 Growth ETF",
-          "rendimiento_1m_pct": -3.07,
+          "rendimiento_1m_pct": -2.78,
           "fuente": "Yahoo Finance",
           "vanguard": true
         },
         {
           "ticker": "VGT",
           "nombre": "Vanguard Information Technology ETF",
-          "rendimiento_1m_pct": -3.41,
+          "rendimiento_1m_pct": -3.0,
           "fuente": "Yahoo Finance",
           "vanguard": true
         }
@@ -163,7 +163,7 @@
       "mejor_opcion": {
         "ticker": "QQQ",
         "nombre": "Invesco QQQ Trust (Nasdaq-100)",
-        "rendimiento_1m_pct": -1.05,
+        "rendimiento_1m_pct": -0.65,
         "fuente": "Yahoo Finance",
         "vanguard": false
       }
@@ -173,35 +173,35 @@
         {
           "ticker": "AGG",
           "nombre": "iShares Core U.S. Aggregate Bond ETF",
-          "rendimiento_1m_pct": 0.17,
+          "rendimiento_1m_pct": 0.16,
           "fuente": "Yahoo Finance",
           "vanguard": false
         },
         {
           "ticker": "BND",
           "nombre": "Vanguard Total Bond Market ETF",
-          "rendimiento_1m_pct": -0.2,
+          "rendimiento_1m_pct": -0.19,
           "fuente": "Yahoo Finance",
           "vanguard": true
         },
         {
           "ticker": "TLT",
           "nombre": "iShares 20+ Year Treasury Bond ETF",
-          "rendimiento_1m_pct": -0.43,
+          "rendimiento_1m_pct": -0.44,
           "fuente": "Yahoo Finance",
           "vanguard": false
         },
         {
           "ticker": "BNDX",
           "nombre": "Vanguard Total International Bond ETF",
-          "rendimiento_1m_pct": -0.81,
+          "rendimiento_1m_pct": -0.87,
           "fuente": "Yahoo Finance",
           "vanguard": true
         },
         {
           "ticker": "VTEB",
           "nombre": "Vanguard Tax-Exempt Bond ETF",
-          "rendimiento_1m_pct": -3.12,
+          "rendimiento_1m_pct": -3.04,
           "fuente": "Yahoo Finance",
           "vanguard": true
         }
@@ -209,7 +209,7 @@
       "mejor_opcion": {
         "ticker": "BND",
         "nombre": "Vanguard Total Bond Market ETF",
-        "rendimiento_1m_pct": -0.2,
+        "rendimiento_1m_pct": -0.19,
         "fuente": "Yahoo Finance",
         "vanguard": true
       }
@@ -219,35 +219,35 @@
         {
           "ticker": "VNQ",
           "nombre": "Vanguard Real Estate ETF",
-          "rendimiento_1m_pct": -0.29,
+          "rendimiento_1m_pct": -0.22,
           "fuente": "Yahoo Finance",
           "vanguard": true
         },
         {
           "ticker": "VDE",
           "nombre": "Vanguard Energy ETF",
-          "rendimiento_1m_pct": -1.0,
+          "rendimiento_1m_pct": -1.04,
           "fuente": "Yahoo Finance",
           "vanguard": true
         },
         {
           "ticker": "XOM",
           "nombre": "Exxon Mobil Corp",
-          "rendimiento_1m_pct": -2.8,
+          "rendimiento_1m_pct": -2.92,
           "fuente": "Yahoo Finance",
           "vanguard": false
         },
         {
           "ticker": "VHT",
           "nombre": "Vanguard Health Care ETF",
-          "rendimiento_1m_pct": -4.2,
+          "rendimiento_1m_pct": -4.26,
           "fuente": "Yahoo Finance",
           "vanguard": true
         },
         {
           "ticker": "VFH",
           "nombre": "Vanguard Financials ETF",
-          "rendimiento_1m_pct": -6.07,
+          "rendimiento_1m_pct": -5.88,
           "fuente": "Yahoo Finance",
           "vanguard": true
         }
@@ -255,7 +255,7 @@
       "mejor_opcion": {
         "ticker": "VNQ",
         "nombre": "Vanguard Real Estate ETF",
-        "rendimiento_1m_pct": -0.29,
+        "rendimiento_1m_pct": -0.22,
         "fuente": "Yahoo Finance",
         "vanguard": true
       }
